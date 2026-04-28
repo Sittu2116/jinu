@@ -4,3 +4,4 @@ c=50
 print(a+b+c)
 print(c-b)
 print(b-a)
+print(a*b*c)
